@@ -1,0 +1,53 @@
+import java.util.Scanner;
+
+public class kata5 {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        double totalPedido = 0;
+        int opcion;
+
+        do {
+            // Mostramos el menú en cada iteración
+            System.out.println("--- Menú de la Cafetería ---");
+            System.out.println("1. Café ($4.000)");
+            System.out.println("2. Muffin ($3.500)");
+            System.out.println("3. Sandwich ($7.500)");
+            System.out.println("4. Jugo ($5.000)");
+            System.out.println("5. Té ($3.000)");
+            System.out.println("6. Salir");
+            System.out.print("Elige una opción: ");
+            opcion = scanner.nextInt();
+
+            switch (opcion) {
+                case 1:
+                    totalPedido += 4000;
+                    System.out.println("Producto agregado: Café ($4.000)");
+                    break;
+                case 2:
+                    totalPedido += 3500;
+                    System.out.println("Producto agregado: Muffin ($3.500)");
+                    break;
+                case 3:
+                    totalPedido += 7500;
+                    System.out.println("Producto agregado: Sandwich ($7.500)");
+                    break;
+                case 4:
+                    totalPedido += 5000;
+                    System.out.println("Producto agregado: Jugo ($5.000)");
+                    break;
+                case 5:
+                    totalPedido += 3000;
+                    System.out.println("Producto agregado: Té ($3.000)");
+                    break;
+                case 6:
+                    System.out.println("Total del pedido: $" + totalPedido);
+                    break;
+                default:
+                    System.out.println("Opción inválida. Intenta de nuevo.");
+            }
+        } while (opcion != 6);
+
+        scanner.close();
+    }
+}
